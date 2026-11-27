@@ -1290,7 +1290,7 @@
 						{
 							"bpPath": "/Game/PrimalEarth/CoreBlueprints/Items/Consumables/PrimalItemConsumable_RawPrimeMeat_Fish.PrimalItemConsumable_RawPrimeMeat_Fish",
 							"maxQuantityPerCycle": 0,
-							"maxQuantityInTerminal": 1200,
+							"maxQuantityInTerminal": 600,
 							"quantityPerDino": 5,
 							"alternateSelectMode": 0,
                             "alternateItemsChance": 0,
